@@ -1,0 +1,24 @@
+# Global configuration for local agents
+# Enables multi-agent orchestration and basic defaults
+
+[agents]
+enabled = true
+multi_agent = true
+default_model = "gpt-5-mini"
+# Maximum number of agents to run concurrently
+max_concurrent = 3
+
+[[agents.instances]]
+name = "knowledge_first"
+role = "knowledge"
+description = "Indexes recipes, creates summaries, and maintains Knowledge/Favorites.md"
+script = "AGENTS.md"
+
+[[agents.instances]]
+name = "search_agent"
+role = "search"
+description = "Performs fast text searches (e.g., rg) across the workspace"
+
+[logging]
+level = "info"
+file = "logs/agents.log"
