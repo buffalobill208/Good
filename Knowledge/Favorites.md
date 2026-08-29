@@ -12,3 +12,5 @@
 - [Linguine alla Vongole](../Seafood%20Recipes/Linguine%20alla%20Vongole.md)
 - [Salmon Sushi_Sashimi](../Seafood%20Recipes/Salmon%20Sushi_Sashimi.md)
 - [Shrimp Fajitas](../Seafood%20Recipes/Shrimp%20Fajitas.md)
+- [Jalisco-Style Chicken Enchiladas](../Jalisco-Style%20Chicken%20Enchiladas.md)
+- [Garlic Butter Shrimp Scampi](../Garlic%20Butter%20Shrimp%20Scampi.md)
