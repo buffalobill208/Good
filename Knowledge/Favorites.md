@@ -14,3 +14,5 @@
 - [Shrimp Fajitas](../Seafood%20Recipes/Shrimp%20Fajitas.md)
 - [Jalisco-Style Chicken Enchiladas](../Jalisco-Style%20Chicken%20Enchiladas.md)
 - [Garlic Butter Shrimp Scampi](../Garlic%20Butter%20Shrimp%20Scampi.md)
+- [Green Curry Salmon](../Green%20Curry%20Salmon.md)
+- [Vietnamese-Style Grilled Steak Salad](../Vietnamese-Style%20Grilled%20Steak%20Salad.md)
