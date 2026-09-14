@@ -14,8 +14,7 @@ Recipes are Markdown files; a small set of Python utility scripts handle import 
 cleanup (PDF→Markdown, URL scraping, fence stripping). There is no build, test suite,
 or package manifest — work here is content curation plus occasional script runs.
 
-This is not a git repository. There is no version control safety net, so treat
-deletes and overwrites of recipe files as irreversible.
+This is a git repository. There is version control safety net.
 
 ## Layout
 

@@ -35,9 +35,5 @@ Keep this recipe collection accessible, indexed, and cooking-ready. Maintain fav
   - `Knowledge/Favorites.md`
   - `Knowledge/Preferences.md`
   - `Knowledge/Protein-Tags.md`
-- Current preference examples to honor in recommendations:
-  - `Baja fish tacos`: mahi-mahi preferred
-  - `Bang bang chicken`: without sauce is acceptable
-  - `Marry Me Tortellini`: plain pasta swap is preferred; ample spinach recommended
-  - `Mandarin Pasta Salad`: smaller/simpler and best served fresh
+- Preference examples to honor in recommendations: see `Knowledge/Preferences.md` (source of truth — always re-read it live, it changes independently of this file).
 - Scripts at the root (e.g., `pdf_to_markdown_convert.py`) are available for future batch conversions.
