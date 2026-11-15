@@ -25,7 +25,7 @@ Serves: 2
 
 - Slice the onion into strips and chop the scallions for garnish.
 - If needed, slice the beef into bite-sized pieces (or use thinly sliced bulgogi-style beef).
-- Soft-boil the eggs for 6 minutes, chill in cold water, then peel.
+- Soft-boil the eggs for 4 minutes, chill in cold water, then peel.
 - In a pot, combine water, hondashi, soy sauce, mirin, and sugar; bring to a boil.
 - Add onions and cook until tender, 5-10 minutes.
 - Add beef and simmer 5-10 minutes (2-3 minutes for premium beef). Skim any scum.
