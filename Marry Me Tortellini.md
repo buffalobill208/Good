@@ -12,7 +12,6 @@
 - 1 taste salt Kosher
 - 2 tsp of Italian seasoning
 - 1 taste black pepper coarse ground
-- 2 teaspoons Italian seasoning
 - 1-1/2 tablespoons flour as needed to thicken olive oil as needed
 - 1 Small onion sliced
 - 3 cloves garlics minced
